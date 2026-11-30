@@ -7983,5 +7983,66 @@
     "palabra": "SAMUCO",
     "longitud": 6,
     "significado": "quiere decir sollozo, hipo o resaca."
+  },
+  {
+    "id": 1311,
+    "palabra": "ZARRIAS",
+    "longitud": 7,
+    "significado": "quiere decir harapos."
+  },
+  {
+    "id": 1312,
+    "palabra": "PILAZANA",
+    "longitud": 8,
+    "significado": "es una de las formas de llamar a la mariposa."
+  },
+  {
+    "id": 1313,
+    "palabra": "BRANQUETA",
+    "longitud": 9,
+    "significado": "significa paja o brizna."
+  },
+  {
+    "id": 1314,
+    "palabra": "DEZAGA",
+    "longitud": 6,
+    "significado": "quiere decir detrás."
+  },
+  {
+    "id": 1315,
+    "palabra": "ARNAL",
+    "longitud": 5,
+    "significado": "se llama a un colmenar o abejar."
+  },
+  {
+    "id": 1316,
+    "palabra": "FABON",
+    "palabraMostrar": "FABÓN",
+    "longitud": 5,
+    "significado": "significa habón."
+  },
+  {
+    "id": 1317,
+    "palabra": "REPLEGAR",
+    "longitud": 8,
+    "significado": "quiere decir recoger, recolectar, cosechar, recaudar..."
+  },
+  {
+    "id": 1318,
+    "palabra": "ATURAR",
+    "longitud": 6,
+    "significado": "significa detener, desistir, aflojar, ceder, quedarse quieto..."
+  },
+  {
+    "id": 1319,
+    "palabra": "FILLO",
+    "longitud": 5,
+    "significado": "quiere decir hijo."
+  },
+  {
+    "id": 1320,
+    "palabra": "FURTADA",
+    "longitud": 7,
+    "significado": "es un hurto o robo."
   }
 ]
