@@ -8044,5 +8044,35 @@
     "palabra": "FURTADA",
     "longitud": 7,
     "significado": "es un hurto o robo."
+  },
+  {
+    "id": 1321,
+    "palabra": "ZARRIERO",
+    "longitud": 8,
+    "significado": "significa trastero o lugar donde se guardan zarrios."
+  },
+  {
+    "id": 1322,
+    "palabra": "ESNAFRATO",
+    "longitud": 9,
+    "significado": "quiere decir herido, rasguñado, llagado o ulcerado."
+  },
+  {
+    "id": 1323,
+    "palabra": "RISTOLERO",
+    "longitud": 9,
+    "significado": "quiere decir risueño, sonriente, alegre..."
+  },
+  {
+    "id": 1324,
+    "palabra": "FARDIAR",
+    "longitud": 7,
+    "significado": "significa transportar, portear, acarrear bultos o mover paquetes."
+  },
+  {
+    "id": 1325,
+    "palabra": "REPINCHO",
+    "longitud": 8,
+    "significado": "quiere decir muy elegante."
   }
 ]
