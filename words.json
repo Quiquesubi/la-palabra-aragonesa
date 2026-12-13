@@ -8074,5 +8074,35 @@
     "palabra": "REPINCHO",
     "longitud": 8,
     "significado": "quiere decir muy elegante."
+  },
+  {
+    "id": 1326,
+    "palabra": "DANDALOSO",
+    "longitud": 9,
+    "significado": "significa indeciso, dubitativo, vacilante..."
+  },
+  {
+    "id": 1327,
+    "palabra": "ZARRIAR",
+    "longitud": 7,
+    "significado": "quiere decir acumular trastos o zarrios inútiles."
+  },
+  {
+    "id": 1328,
+    "palabra": "FERRIZO",
+    "longitud": 7,
+    "significado": "significa férreo, muy duro."
+  },
+  {
+    "id": 1329,
+    "palabra": "BARRAR,
+    "longitud": 6,
+    "significado": "es cerrar. También significa tachar o dibujar barras o rayas."
+  },
+  {
+    "id": 12330,
+    "palabraMostrar": "MASCARAU",
+    "longitud": 8,
+    "significado": "quiere decir tiznado o manchado. También se dice de un animal con manchas en la cara."
   }
 ]
