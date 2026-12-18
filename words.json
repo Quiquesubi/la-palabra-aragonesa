@@ -8100,9 +8100,39 @@
     "significado": "es cerrar. También significa tachar o dibujar barras o rayas."
   },
   {
-    "id": 1230,
+    "id": 1330,
     "palabraMostrar": "MASCARAU",
     "longitud": 8,
     "significado": "quiere decir tiznado o manchado. También se dice de un animal con manchas en la cara."
+  },
+   {
+    "id": 1331,
+    "palabra": "FICAR",     
+    "longitud": 5,
+    "significado": "significa meter, introducir, colocar, poner... También quiere decir propinar, pegar o dar."
+  },
+   {
+    "id": 1332,
+    "palabra": "VIELLO",     
+    "longitud": 6,
+    "significado": "quiere decir viejo."
+  },
+   {
+    "id": 1333,
+    "palabra": "RUSTIU",     
+    "longitud": 6,
+    "significado": "significa asado, tostado, gratinado... También quiere decir masticado o triturado con los dientes."
+  },
+   {
+    "id": 1334,
+    "palabra": "MILLOR",     
+    "longitud": 6,
+    "significado": "quiere decir mejor."
+  },
+   {
+    "id": 1335,
+    "palabra": "BULLERO",     
+    "longitud": 7,
+    "significado": "significa ruidoso."
   }
 ]
