@@ -8134,5 +8134,35 @@
     "palabra": "BULLERO",     
     "longitud": 7,
     "significado": "significa ruidoso."
+  },
+   {
+    "id": 1336,
+    "palabra": "NADAL",     
+    "longitud": 5,
+    "significado": "significa Navidad."
+  },
+   {
+    "id": 1337,
+    "palabra": "LEITO",     
+    "longitud": 5,
+    "significado": "quiere decir cama, lecho..."
+  },
+   {
+    "id": 1338,
+    "palabra": "SUENIO",     
+    "longitud": 6,
+    "significado": "significa sueño."
+  },
+   {
+    "id": 1339,
+    "palabra": "AFOGAU",     
+    "longitud": 6,
+    "significado": "quiere decir ahogado."
+  },
+   {
+    "id": 1340,
+    "palabra": "PENCHAR",     
+    "longitud": 7,
+    "significado": "significa colgar, ahorcar, elevar, colocar en alto..."
   }
 ]
