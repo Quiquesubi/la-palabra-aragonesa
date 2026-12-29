@@ -8200,30 +8200,5 @@
     "palabra": "EMBOTE",
     "longitud": 6,
     "significado": "quiere decir mote o apodo."
-  },
-  {
-    "id": 1347,
-    "palabra": "SEGUDIR"
-    "longitud": 7,
-    "significado": "significa sacudir o zarandear."
-  },
-  {
-    "id": 1348,
-    "palabra": "PASATIZO",
-    "longitud": 8,
-    "significado": "quiere decir rancio, pasado o estropeado."
-  },
-  {
-    "id": 1349,
-    "palabra": "FABAN",
-    "palabraMostrar": "FABÁN",
-    "longitud": 5,
-    "significado": "significa tonto, simple, infeliz, estúpido, inocente..."
-  },
-  {
-    "id": 1350,
-    "palabra": "REBIFADA",
-    "longitud": 8,
-    "significado": "es un enfrentamiento o desplante."
   }
 ]
