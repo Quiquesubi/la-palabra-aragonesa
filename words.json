@@ -8212,5 +8212,12 @@
     "palabra": "PASATIZO",
     "longitud": 8,
     "significado": "quiere decir rancio, pasado o estropeado."
+  },
+  {
+    "id": 1349,
+    "palabra": "FABAN",
+    "palabraMostrar": "FABÁN",
+    "longitud": 5,
+    "significado": "significa tonto, simple, infeliz, estúpido, inocente, necio..."
   }
 ]
